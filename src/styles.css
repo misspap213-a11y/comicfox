@@ -43,19 +43,19 @@
 }
 
 .dark {
-  --stage: #0c0b0a;
-  --paper: #141210;
-  --ink: #f4efe7;
-  --muted: #b3aa9e;
-  --line: #2c2822;
+  --stage: #0e0d0c;
+  --paper: #171513;
+  --ink: #f4f1ec;
+  --muted: #a8a29a;
+  --line: #3a3632;
   --amber: #f0a202;
   --amber-ink: #1a1408;
-  --card: #1d1a16;
-  --inverse: #f4efe7;
-  --inverse-fg: #17140f;
-  --screen: #0d0c0a;
-  --screen-fg: #f6f1e8;
-  --screen-dim: #a3988c;
+  --card: #2a2724;
+  --inverse: #2e2b28;
+  --inverse-fg: #f6f3ee;
+  --screen: #34302c;
+  --screen-fg: #f7f4ef;
+  --screen-dim: #c2bbb2;
   --danger: #e7b2a8;
   color-scheme: dark;
 }
@@ -114,7 +114,7 @@
   .marquee-track {
     display: flex;
     width: max-content;
-    animation: marquee 36s linear infinite;
+    animation: marquee 78s linear infinite;
   }
   .marquee:hover .marquee-track {
     animation-play-state: paused;

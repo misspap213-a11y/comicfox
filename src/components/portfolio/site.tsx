@@ -37,11 +37,11 @@ function Marquee() {
   const row = [...marquee, ...marquee];
   return (
     <div className="marquee overflow-hidden border-y-4 border-amber bg-screen text-screen-fg">
-      <div className="marquee-track py-3">
+      <div className="marquee-track py-4">
         {row.map((item, i) => (
           <span key={`${item}-${i}`} className="flex items-center">
-            <span className="px-4 text-sm font-semibold tracking-tight sm:text-base">{item}</span>
-            <span className="text-amber" aria-hidden="true">
+            <span className="px-5 text-lg font-semibold tracking-tight sm:text-xl">{item}</span>
+            <span className="text-xl text-amber" aria-hidden="true">
               +
             </span>
           </span>

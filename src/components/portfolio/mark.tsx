@@ -2,18 +2,12 @@ export function Mark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
       <circle cx="16" cy="16" r="16" className="fill-amber" />
+      <polygon points="10.5,14 14.2,3.2 18.4,13.2" className="fill-amber-ink" />
       <path
-        d="M8.2 21.2 16 8.2l7.8 13"
-        className="fill-none stroke-amber-ink"
-        strokeWidth="2.2"
-        strokeLinejoin="round"
+        className="fill-amber-ink"
+        d="M8.2 16.2c.2 4.6 3.4 8 7.6 8 2.6 0 5-1 7.2-2.6l4.2-3.4-2.2-2.6c-2.6-1.6-5.6-2-8.2-1.2-2.2-1.4-4.4-1.6-6.4-.4-1.4.8-2.2 1.6-2.2 2.2z"
       />
-      <path
-        d="M11.2 16.4h9.6"
-        className="stroke-amber-ink"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-      />
+      <circle cx="14.2" cy="17.2" r="1.35" className="fill-amber" />
     </svg>
   );
 }
