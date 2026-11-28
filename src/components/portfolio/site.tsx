@@ -89,7 +89,7 @@ export function Site() {
         <header className="sticky top-3 z-30 px-3 pt-3 sm:px-6">
           <div className="flex items-center gap-1 rounded-full bg-inverse px-2 py-1.5 text-inverse-fg shadow-soft sm:px-3">
             <a href="#top" className="flex min-h-11 items-center gap-2 rounded-full px-2">
-              <Mark className="h-11 w-auto" />
+              <Mark className="size-11" />
               <span className="text-sm font-bold tracking-tight">Comicfox.</span>
             </a>
             <nav className="ml-3 hidden items-center gap-1 lg:flex" aria-label="Primary">
