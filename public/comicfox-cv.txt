@@ -1,0 +1,24 @@
+COMICFOX
+Programmer
+johnsonkenken11@gmail.com
+https://x.com/ComicFoxxx
+
+EDUCATION
+B.Sc. Computer Science
+Tansian University, Umunya, Nigeria
+
+WHAT I BUILD
+Complex web apps, mobile apps, desktop software, and Python systems.
+Languages: JavaScript, Python, C++, React Native.
+
+SELECTED WORK
+Hooksapp — React Native dating app with realtime escrow locked before two people meet.
+OFMX — C++ desktop console for OFM chat teams. Full conversation memory. Any LLM or local Ollama.
+Vaypeer — https://vaypeer.com — decentralized P2P marketplace. Gift-card verification. Next.js, smart contracts, ethers.js. Trades settle without deposits to the platform.
+KMK Salfati Avenue — https://kmksalfatiavenue.xyz — restaurant menu with search and an owner desk to add, edit, and delete items. Next.js.
+Bitflow — wallet connection optimized for the Xverse wallet so bitcoin streaming holds.
+Sports arbitrage bot — Python and machine learning. Scans sportsbooks and finds arbitrage.
+Crypto trading bot — Python and machine learning. Reads past market structure, predicts entries, places limit orders.
+
+CONTACT
+Email only: johnsonkenken11@gmail.com
