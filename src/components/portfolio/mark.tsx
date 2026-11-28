@@ -1,6 +1,6 @@
 export function Mark({ className }: { className?: string }) {
   return (
-    <span className={`grid place-items-center rounded-full bg-[#f4efe7] ${className ?? ""}`}>
+    <span className={`grid place-items-center rounded-full bg-black ${className ?? ""}`}>
       <img src="/fox-logo.png" alt="" aria-hidden="true" className="h-[78%] w-[78%] object-contain" />
     </span>
   );
